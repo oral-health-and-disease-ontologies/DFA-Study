@@ -46,7 +46,7 @@ def parse_prefixes(view:SchemaView) -> Text:
         temp_uri = view.schema.id
         if temp_uri[-1] not in ['/', '#']:
             temp_uri += "/"
-        ttl_str += f"@prefix {view.schema.default_prefix} <{temp_uri}> .\n"
+        ttl_str += f"@prefix {view.schema.default_prefix}: <{temp_uri}> .\n"
 
     # build turle prefix statments
     for _, prefix_obj in prefix_dict.items(): 

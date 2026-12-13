@@ -18,7 +18,7 @@ imports:
   - linkml:types
   - core
 default_range: string
-default_prefix: dfs
+default_prefix: idaf
 
 slots:
   idaf_1_a:

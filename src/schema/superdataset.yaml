@@ -99,6 +99,14 @@ classes:
       - dfs_avoidance_fear
       - dfs_specific_stimuli_fear
       - dfs_physiological_arousal
+      - idaf_total_score
+      - idaf_cognitive
+      - idaf_physiological
+      - idaf_behavioral
+      - idaf_emotional
+      - idaf_phobia
+      - idaf_stimulus
+      - mdas_total_score
 
 
 slots:
@@ -653,6 +661,62 @@ slots:
   dfs_physiological_arousal:
     description: >-
       Sum dfs items 3, 4, 5, 6, 7.
+    range: integer
+    implements:
+      - owl:DatatypeProperty
+
+  idaf_total_score:
+    description: >-
+      Sum the following 8 items: 1a through 1h.
+    range: integer
+    implements:
+      - owl:DatatypeProperty
+
+  idaf_cognitive:
+    description: >-
+      Sum 1d and 1h.
+    range: integer
+    implements:
+      - owl:DatatypeProperty
+
+  idaf_physiological:
+    description: >-
+      Sum 1c and 1f.
+    range: integer
+    implements:
+      - owl:DatatypeProperty
+
+  idaf_behavioral:
+    description: >-
+      Sum 1a, 1b, 1e, and 1g.
+    range: integer
+    implements:
+      - owl:DatatypeProperty
+
+  idaf_emotional:
+    description: >-
+      Sum items 1b and 1g.
+    range: integer
+    implements:
+      - owl:DatatypeProperty
+
+  idaf_phobia:
+    description: >-
+      Sum items 2a through 2c; if either or both 2d or 2e are answered “yes,” then the specific phobia diagnosis does not apply.
+    range: integer
+    implements:
+      - owl:DatatypeProperty
+
+  idaf_stimulus:
+    description: >-
+      Sum the following 10 items: 3a through 3j.
+    range: integer
+    implements:
+      - owl:DatatypeProperty
+
+  mdas_total_score:
+    description: >-
+      Sum mdas1-5.
     range: integer
     implements:
       - owl:DatatypeProperty

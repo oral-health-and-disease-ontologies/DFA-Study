@@ -18,7 +18,7 @@ imports:
   - linkml:types
   - core
 default_range: string
-default_prefix: dfs
+default_prefix: mdas
 
 slots:
   S3_Q4A:
